@@ -1,29 +1,44 @@
-# Biscoito Globo — Redesign conceitual (React + Vite)
+# Biscoito Globo – Redesign Conceitual
 
-## Rodar no computador
-1. Instale o Node.js (versão 18 ou mais nova).
-2. Na pasta do projeto:
-   npm install
-   npm run dev
-3. Abra o endereço que aparecer no terminal (geralmente http://localhost:5173).
+Redesign conceitual de uma loja online para o Biscoito Globo, com conta de cliente, carrinho e pagamento simulado.
 
-## Gerar a versão para publicar
-   npm run build
-Os arquivos finais ficam na pasta `dist/` (dá para subir na Vercel, Netlify etc.).
+> ⚠️ Projeto de portfólio, sem vínculo com a marca. Este não é o site oficial.
 
-## Onde editar
-- Preços, produtos, horário, chave Pix e parcelas: src/data/loja.js
-- Seções do site: src/components/
-- Tela de criar conta / entrar: src/components/TelaConta.jsx
-- Checkout e pagamento: src/components/Checkout.jsx, PagamentoPix.jsx, PagamentoCartao.jsx
-- Lógica do carrinho e da conta: src/hooks/
-- Visual e animações: src/index.css
+🔗 **Acesse:** https://pedromelounit.github.io/biscoito-globo/
 
-## Antes de usar com clientes reais
-- Conta: hoje fica salva só no navegador (demonstração). Para uso real, ligar a um
-  serviço de autenticação (Firebase Auth, Supabase, API própria).
-- Pix: com a chave real em src/data/loja.js, o QR Code já recebe pagamentos, mas a
-  confirmação é manual ("Já fiz o pagamento"). Para confirmação automática, usar um
-  gateway (Mercado Pago, Asaas, Pagar.me, Efí) com webhook no servidor.
-- Cartão: é um formulário de demonstração, nenhum valor é cobrado. Para cobrar, usar o
-  SDK do gateway, que envia os dados do cartão direto para ele (nunca para o seu servidor).
+## Funcionalidades
+- Criação de conta e login, com validação dos campos
+- Catálogo de produtos (salgado e doce) com carrinho de compras
+- Regras de pedido: pedido mínimo de R$ 100 e entrega grátis acima de R$ 230
+- Pagamento simulado por Pix e cartão
+- Opções de retirada e de revenda
+- Layout responsivo (computador e celular)
+
+## Tecnologias
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Estrutura
+- `src/components` → componentes da interface (cabeçalho, hero, tela de conta…)
+- `src/hooks` → hooks personalizados
+- `src/data` → dados dos produtos
+- `src/utils` → funções de pagamento (Pix e cartão)
+- `public/img` → imagens
+
+## Como rodar
+```bash
+npm install
+npm run dev
+```
+
+## Como publicar
+```bash
+npm run build
+```
+O build vai para a pasta `docs`, publicada pelo GitHub Pages.
+
+## Autor
+**Pedro Melo** – Estudante de Ciência da Computação (Unit)
+[@dev.pmelo](https://instagram.com/dev.pmelo)
