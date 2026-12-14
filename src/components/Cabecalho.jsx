@@ -16,7 +16,7 @@ export default function Cabecalho({ itens, conta, onSair, onEntrar, onAbrirCarri
     <header className="cabecalho">
       <div className="container cabecalho__conteudo">
         <a href="#topo" className="marca">
-          <img src="/img/logo-globo.png" alt="" className="marca__logo" width="52" height="52" />
+          <img src="img/logo-globo.png" alt="" className="marca__logo" width="52" height="52" />
           <span className="marca__nome">Biscoito Globo</span>
         </a>
 

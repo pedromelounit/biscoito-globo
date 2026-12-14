@@ -23,7 +23,7 @@ export default function Hero({ nome }) {
         </div>
         <img
           className="hero__foto"
-          src="/img/hero-praia.jpg"
+          src="img/hero-praia.jpg"
           alt="Pacote de Biscoito Globo erguido diante da praia, com o Pão de Açúcar ao fundo"
           width="595"
           height="631"

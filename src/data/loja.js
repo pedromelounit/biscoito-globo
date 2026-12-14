@@ -6,7 +6,7 @@ export const PRODUTOS = [
     tag: 'Salgado',
     descricao: 'Saco com 25 pacotes. O clássico da orla, crocante e levinho.',
     preco: 65,
-    foto: '/img/salgado.jpg',
+    foto: 'img/salgado.jpg',
     alt: 'Pacote e caixa do Biscoito Globo salgado'
   },
   {
@@ -15,7 +15,7 @@ export const PRODUTOS = [
     tag: 'Doce',
     descricao: 'A versão docinha, perfeita com um mate gelado.',
     preco: 65, // TODO: confirmar o preço real do doce
-    foto: '/img/doce.jpg',
+    foto: 'img/doce.jpg',
     alt: 'Pacote e caixa do Biscoito Globo doce'
   }
 ];

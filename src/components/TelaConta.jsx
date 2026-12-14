@@ -42,9 +42,9 @@ export default function TelaConta({ onCriar, onEntrar, onPular }) {
   return (
     <div className="conta">
       <div className="conta__visual">
-        <img src="/img/hero-praia.jpg" alt="" />
+        <img src="img/hero-praia.jpg" alt="" />
         <div className="conta__visual-texto">
-          <img src="/img/logo-globo.png" alt="" className="conta__logo" width="56" height="56" />
+          <img src="img/logo-globo.png" alt="" className="conta__logo" width="56" height="56" />
           <p>O sabor da praia, entregue na sua porta.</p>
         </div>
       </div>
